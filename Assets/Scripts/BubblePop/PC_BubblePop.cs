@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.XR;
 
 [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
-public class PC_Bubble : MonoBehaviour
+public class PC_BubblePop : MonoBehaviour
 {
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 10f;
