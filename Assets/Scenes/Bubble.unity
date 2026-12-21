@@ -1337,7 +1337,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4482d17d98b6104428a581f4ef62b22d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelLoader
-  currentLevel: {fileID: 11400000, guid: 40e0831a2aba12f48b74433e585e4c41, type: 2}
+  currentLevel: {fileID: 11400000, guid: 2a148a784fe73064a83a0c373e5d4d9f, type: 2}
   tileMappings:
   - symbol: 82
     prefab: {fileID: 6635703838998500739, guid: 8324a1aa88ee7064aa58bf7b4fdbeb7f, type: 3}
@@ -1355,7 +1355,9 @@ MonoBehaviour:
     prefab: {fileID: 6635703838998500739, guid: 92b5bd9d8ae5e4343b012c08053f7cff, type: 3}
   - symbol: 88
     prefab: {fileID: 6635703838998500739, guid: 3809e1ac1b76ab646856978bf6844246, type: 3}
-  - symbol: 74
+  - symbol: 72
+    prefab: {fileID: 6635703838998500739, guid: aa43105f50ffc47458391e7ba46c8e55, type: 3}
+  - symbol: 86
     prefab: {fileID: 6635703838998500739, guid: aa43105f50ffc47458391e7ba46c8e55, type: 3}
   gridOrigin: {x: -7.5, y: 6.5}
   cellSize: {x: 1, y: 1}

@@ -15,9 +15,9 @@ MonoBehaviour:
   stageNumber: 12
   layout:
   - ....S..S....
-  - CBS..S..J.
+  - CBS..S..V.
   - ..SSSSSSSS..
   - ....SCBS....
   - ..SSSSSSSS..
-  - .J..S..SCB..
+  - .V..S..SCB..
   - ....S..S....
