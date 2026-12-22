@@ -12,8 +12,10 @@ GameObject:
   - component: {fileID: 626719024987737785}
   - component: {fileID: 2870349864279128018}
   - component: {fileID: 8480806793572614801}
-  m_Layer: 0
-  m_Name: Bubble_Jellyfish
+  - component: {fileID: -4048996303699296932}
+  - component: {fileID: -396655880970892135}
+  m_Layer: 6
+  m_Name: Jellyfish_H
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -83,12 +85,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.8564265, a: 1}
+  m_Sprite: {fileID: 21300000, guid: ed8ed8da3952e074bb0623e6fbbd17f9, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.9, y: 0.98}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -132,8 +134,8 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
+    oldSize: {x: 0.9, y: 0.98}
+    newSize: {x: 0.9, y: 0.98}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -155,3 +157,47 @@ MonoBehaviour:
   hitPoints: 3
   scoreValue: 0
   isIndestructable: 0
+--- !u!50 &-4048996303699296932
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6635703838998500739}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 1
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!114 &-396655880970892135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6635703838998500739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3114620f8da547f46b60ba7591401b82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Jellyfish
+  patrolAxis: 0
+  moveSpeed: 2.5
+  pinkSprite: {fileID: 21300000, guid: ed8ed8da3952e074bb0623e6fbbd17f9, type: 3}
+  greenSprite: {fileID: 21300000, guid: 86ad4604237a98048b21b4c5c5e77f01, type: 3}
+  orangeSprite: {fileID: 21300000, guid: d80f54217ce34c642ac311058c186a31, type: 3}
